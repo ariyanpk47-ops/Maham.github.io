@@ -105,3 +105,21 @@ p{
 .her-btn:hover {
   background: #7dd3fc;
 }
+
+/* About Section */
+.about {
+  padding: 70px 0;
+  border-top: 1px solid #334155;
+}
+
+.about h2 {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.about p {
+  max-width: 800px;
+  font-size: 18px;
+  line-height:1.9;
+  color: #cbd5e1;
+}
