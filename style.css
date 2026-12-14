@@ -54,3 +54,54 @@ p{
 .navbar a:hover {
   colo: #39bdf8;
 }
+/* Hero Section */
+.hero {
+  min-hieght: 75vh;
+  display: flex;
+  flex-direction: colum;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 70px 0;
+}
+
+.intro {
+  color: #38bdf8;
+  letter-spacing: 3px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.hero h1 {
+  font-size: 55px;
+  margin-top: 15px;
+}
+
+.hero h1 span {
+  color: #38bdf8;
+}
+
+.hero h2 {
+  color: #cbd5e1;
+  font-size: 26px;
+  margin-top: 10px;
+}
+
+.description {
+  max-width: 650px;
+  margin-top: 20px;
+}
+
+.hero-btn {
+  display: incline-block;
+  margin-top: 30px;
+  padding: 12px 28px;
+  background: #38bdf8;
+  color: #0f172a;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.her-btn:hover {
+  background: #7dd3fc;
+}
