@@ -302,3 +302,155 @@ footer p {
         padding: 14px 18px;
     }
 }
+/* Premium Dark Portfolio Upgrade */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080f1e;
+    color: #f1f5f9;
+}
+
+::selection {
+    background: #38bdf8;
+    color: #080f1e;
+}
+
+h1, h2, h3 {
+    letter-spacing: 0.5px;
+}
+
+section {
+    scroll-margin-top: 30px;
+}
+
+a {
+    transition: all 0.3s ease;
+}
+
+.skill-card,
+.project-card {
+    background: linear-gradient(
+        145deg,
+        #17243a,
+        #101a2c
+    );
+    border: 1px solid #263b58;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.skill-card:hover,
+.project-card:hover {
+    box-shadow: 0 8px 30px rgba(56, 189, 248, 0.15);
+}
+/* Premium Navigation Bar */
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(8, 15, 30, 0.92);
+    backdrop-filter: blur(12px);
+    padding: 18px 22px;
+    border: 1px solid #263b58;
+    border-radius: 14px;
+    margin-bottom: 35px;
+}
+
+.navbar .logo {
+    font-size: 26px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.navbar ul {
+    gap: 22px;
+}
+
+.navbar a {
+    color: #cbd5e1;
+    font-weight: 600;
+}
+
+.navbar a:hover {
+    color: #38bdf8;
+}
+/* Premium Hero Section */
+
+.hero {
+    min-height: 75vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 90px 0;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 7vw, 76px);
+    line-height: 1.1;
+    margin-top: 16px;
+    font-weight: 800;
+}
+
+.hero h2 {
+    color: #38bdf8;
+    font-size: clamp(22px, 3vw, 30px);
+    margin-top: 14px;
+}
+
+.hero p {
+    max-width: 650px;
+    font-size: 18px;
+    margin-top: 22px;
+    color: #cbd5e1;
+}
+
+.hero a {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 13px 28px;
+    background: #38bdf8;
+    color: #08111f;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.hero a:hover {
+    transform: translateY(-3px);
+    background: #7dd3fc;
+}
+/* Premium About Section */
+
+.about {
+    margin-top: 50px;
+    padding: 45px;
+    background: linear-gradient(145deg, #17243a, #101a2c);
+    border: 1px solid #263b58;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.about h2 {
+    color: #38bdf8;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.about p {
+    color: #cbd5e1;
+    font-size: 17px;
+    line-height: 1.9;
+    max-width: 850px;
+}
+
+@media (max-width: 768px) {
+    .about {
+        padding: 25px;
+    }
+}
+
