@@ -1141,3 +1141,41 @@ footer a:hover {
         font-size: 13px;
     }
 }
+/* Fix Hero Content Order and Spacing */
+
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.hero-content .intro {
+    order: 1;
+    margin: 0 0 18px;
+}
+
+.hero-content h1 {
+    order: 2;
+    margin: 0 0 14px;
+}
+
+.hero-content h2 {
+    order: 3;
+    margin: 0 0 18px;
+}
+
+.hero-content p:not(.intro) {
+    order: 4;
+    margin: 0 0 25px;
+}
+
+.hero-content a {
+    order: 5;
+    margin: 0;
+}
+
+@media (max-width: 768px) {
+    .hero-content {
+        align-items: center;
+    }
+}
