@@ -707,3 +707,34 @@ html {
         width: 100%;
     }
 }
+/* Final Professional Polish */
+
+a {
+    transition: all 0.3s ease;
+}
+
+a:focus-visible {
+    outline: 2px solid #38bdf8;
+    outline-offset: 5px;
+}
+
+button,
+.hero a,
+.project-card a {
+    cursor: pointer;
+}
+
+::selection {
+    background: #38bdf8;
+    color: #08111f;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
