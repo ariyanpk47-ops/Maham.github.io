@@ -1076,3 +1076,29 @@ button,
     font-size: 17px;
     line-height: 1.8;
 }
+/* Premium Footer */
+
+footer {
+    margin-top: 60px;
+    padding: 30px 20px;
+    text-align: center;
+    background: #0b1425;
+    border-top: 1px solid #263b58;
+    color: #94a3b8;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+}
+
+footer p {
+    line-height: 1.8;
+}
+
+footer a {
+    color: #38bdf8;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+footer a:hover {
+    color: #7dd3fc;
+}
