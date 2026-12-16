@@ -882,3 +882,17 @@ button,
 .photo-placeholder span {
     text-shadow: 0 0 12px rgba(56, 189, 248, 0.4);
 }
+/* Premium Hero Button */
+
+.hero-content a {
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(56, 189, 248, 0.20);
+    transition: all 0.3s ease;
+}
+
+.hero-content a:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 30px rgba(56, 189, 248, 0.35);
+    background: #7dd3fc;
+}
