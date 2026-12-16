@@ -939,3 +939,29 @@ button,
 ::-webkit-scrollbar-thumb:hover {
     background: #7dd3fc;
 }
+/* Premium Navbar Hover */
+
+.navbar ul li a {
+    position: relative;
+    padding: 8px 0;
+    transition: color 0.3s ease;
+}
+
+.navbar ul li a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background: #38bdf8;
+    transition: width 0.3s ease;
+}
+
+.navbar ul li a:hover::after {
+    width: 100%;
+}
+
+.navbar ul li a:hover {
+    color: #38bdf8;
+}
