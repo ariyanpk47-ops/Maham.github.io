@@ -965,3 +965,20 @@ button,
 .navbar ul li a:hover {
     color: #38bdf8;
 }
+/* Performance Friendly Effects */
+
+.photo-placeholder {
+    will-change: transform;
+}
+
+@media (max-width: 768px) {
+    .hero::before {
+        width: 220px;
+        height: 220px;
+        filter: blur(70px);
+    }
+
+    .photo-placeholder:hover {
+        transform: none;
+    }
+}
