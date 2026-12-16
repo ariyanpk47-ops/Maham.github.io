@@ -1056,3 +1056,23 @@ button,
     border-color: #38bdf8;
     box-shadow: 0 15px 35px rgba(56, 189, 248, 0.16);
 }
+/* Premium Contact Section */
+
+.contact {
+    position: relative;
+    padding: 50px 30px;
+    background: linear-gradient(145deg, #1b2b45, #101a2c);
+    border: 1px solid rgba(56, 189, 248, 0.25);
+    border-radius: 20px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.2);
+}
+
+.contact h2 {
+    font-size: 34px;
+    font-weight: 800;
+}
+
+.contact p {
+    font-size: 17px;
+    line-height: 1.8;
+}
