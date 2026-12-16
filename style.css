@@ -982,3 +982,24 @@ button,
         transform: none;
     }
 }
+/* About Section Typography Upgrade */
+
+.about {
+    line-height: 1.8;
+}
+
+.about p {
+    font-size: 17px;
+    line-height: 2;
+    color: #cbd5e1;
+}
+
+.about h2 {
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.about p::selection {
+    background: #38bdf8;
+    color: #080f1e;
+}
