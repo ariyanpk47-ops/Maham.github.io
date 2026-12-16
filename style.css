@@ -836,3 +836,17 @@ button,
     transform: translateY(-6px);
     box-shadow: 0 0 45px rgba(56, 189, 248, 0.25);
 }
+/* Hero Intro Badge */
+
+.hero-content .intro {
+    display: inline-block;
+    color: #38bdf8;
+    background: rgba(56, 189, 248, 0.10);
+    border: 1px solid rgba(56, 189, 248, 0.30);
+    padding: 9px 16px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
