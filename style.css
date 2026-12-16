@@ -805,3 +805,34 @@ button,
         height: 280px;
     }
 }
+/* Hero Background Glow */
+
+.hero {
+    position: relative;
+    isolation: isolate;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    width: 350px;
+    height: 350px;
+    top: 15%;
+    right: 10%;
+    background: rgba(56, 189, 248, 0.10);
+    filter: blur(100px);
+    border-radius: 50%;
+    z-index: -1;
+    pointer-events: none;
+}
+
+.photo-placeholder {
+    position: relative;
+    transition: transform 0.4s ease,
+                box-shadow 0.4s ease;
+}
+
+.photo-placeholder:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 0 45px rgba(56, 189, 248, 0.25);
+}
