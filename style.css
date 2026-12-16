@@ -850,3 +850,20 @@ button,
     letter-spacing: 2px;
     margin-bottom: 18px;
 }
+/* Premium Hero Name */
+
+.hero h1 span {
+    background: linear-gradient(90deg, #38bdf8, #818cf8);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 900;
+}
+
+.hero h1 {
+    letter-spacing: -1px;
+}
+
+.hero h2 {
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
