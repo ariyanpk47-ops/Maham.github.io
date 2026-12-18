@@ -1228,3 +1228,15 @@ footer a:hover {
         text-align: center;
     }
 }
+.logo img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+    display: block;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
